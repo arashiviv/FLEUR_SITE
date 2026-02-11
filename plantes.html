@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FLEUR</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="smoke"></div>
+
+<header>
+  <nav>
+    <ul>
+      <li><a href="home.html">Accueil</a></li>
+
+      <li><a href="Products">Produits</a>
+        <ul>
+          <li><a href="bouquet.html">bouquet</a></li>
+          <li><a href="plantes.html">plantes d’intérieur</a></li>
+        </ul>
+      </li>
+      <li><a href="decor.html">Decor</a></li>
+      <li><a href="about.html">À propos</a></li>
+    </ul>
+  </nav>
+</header>
+
+<h1 id="bouquet" class="titlu">Plantes d’intérieur</h1>
+<p class="subtitlu">Une touche de nature pour votre intérieur</p>
+
+<div class="gallery">
+  <span style="--i:0"><img src="cm1.jpg"></span>
+  <span style="--i:1"><img src="cm2.jpg"></span>
+  <span style="--i:2"><img src="cm3.jpg"></span>
+  <span style="--i:3"><img src="cm4.jpg"></span>
+  <span style="--i:4"><img src="cm5.jpg"></span>
+  <span style="--i:5"><img src="cm6.jpg"></span>
+</div>
+
+<section class="categories">
+  <h2>Catégories populaires</h2>
+
+  <div class="category-grid">
+
+    <a href="" class="category-card">
+      <img src="planta1.jpg" alt="Bouquets">
+      <span>🌿 Plantes décoratives par le feuillage</span>
+    </a>
+    <a href="" class="category-card">
+      <img src="planta2.jpg" alt="Boîtes de fleurs">
+      <span>🌸 Plantes décoratives à fleurs</span>
+    </a>
+    <a href="" class="category-card">
+      <img src="planta3.jpg" alt="Événements">
+      <span>🌵 Plantes succulentes et cactus</span>
+    </a>
+    <a href="" class="category-card">
+      <img src="plante5.jpg" alt="Cadeaux supplémentaires">
+      <span>🌱 Plantes retombantes ou grimpantes</span>
+    </a>
+</section>
+    <div class="beneficii-plante">
+
+  <h3>Pourquoi offrir une plante en pot ?</h3>
+
+  <ul class="lista-beneficii">
+    <li> Produisent de l’oxygène et contribuent à créer un environnement plus sain et plus agréable,
+    aussi bien à la maison qu’au bureau.</li>
+    <li> Absorbent certaines substances nocives présentes dans l’air et aident à réduire la pollution
+    intérieure au quotidien.</li>
+    <li>Améliorent la qualité de l’air et l’ambiance générale de la pièce, en apportant une sensation
+    de fraîcheur, de calme et de bien-être.</li>
+    <li>Peuvent aider à l’humidification naturelle de l’air, ce qui est particulièrement bénéfique
+    dans les espaces chauffés ou climatisés.</li>
+  </ul>
+
+  <div class="poze-beneficii">
+    <img src="interior1.jpg" alt="">
+    <img src="interior2.jpg" alt="">
+    <img src="interior3.jpg" alt="">
+    <img src="interior4.jpg" alt="">
+  </div>
+
+</div>
+
+<h1>Commander votre plante</h1>
+<form id="commandeForm">
+  <p id="msgCommande" style="display:none; text-align:center; margin-top:15px;">
+  Merci pour votre commande.
+Notre équipe vous contactera prochainement pour confirmer la disponibilité des fleurs et des plantes d’intérieur, ainsi que les détails de la livraison.
+</p>
+  <label for="fname">Nom:</label>
+  <input type="text" id="fname" name="fname"><br><br>
+
+  <label for="lname">Prenom:</label>
+  <input type="text" id="lname" name="lname"><br><br>
+
+  <label for="numero">Numero:</label>
+  <input type="text" id="numero" name="numero"><br><br>
+
+  <label for="adresse">Adresse:</label>
+  <input type="text" id="adresse" name="adresse"><br><br>
+
+  <input type="submit" value="Envoyer la commande">
+</form>
+
+<p> Dites-nous ce vous imaginez, nous créons un bouquet unique,
+    pensé spécialement pour votre moment...</p>
+
+    
+  <footer id="contact" class="footer">
+  <div class="footer__inner">
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <ul>
+        <li>Email:victoria.fortuna@isa.utm.md</li>
+        <li>Telefon: 0712 345 678</li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Informații</h4>
+      <ul>
+        <li><a href="#">Termeni și condiții</a></li>
+        <li><a href="#">Politica de confidențialitate</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    © 2026 UTM FCIM FFI
+  </div>
+</footer>
+<script>
+  const form = document.getElementById('commandeForm');
+  const msgCommande = document.getElementById('msgCommande');
+
+  form.addEventListener('submit', function(event) {
+    event.preventDefault(); // Empêche l'envoi du formulaire
+
+    // Affiche le message de confirmation
+    msgCommande.style.display = 'block';
+
+    // Réinitialise le formulaire
+    form.reset();
+  });
+</script>
+
+</body>
+</html>

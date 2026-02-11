@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FLEUR</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="smoke"></div>
+
+<header>
+  <nav>
+    <ul>
+      <li><a href="home.html">Accueil</a></li>
+
+      <li><a href="#">Produits</a>
+        <ul>
+          <li><a href="bouquet.html">bouquet</a></li>
+          <li><a href="plantes.html">plantes d’intérieur</a></li>
+        </ul>
+      </li>
+      <li><a href="decor.html">Decor</a></li>
+       <li><a href="about.html">À propos</a></li>
+    </ul>
+  </nav>
+</header>
+<br>
+<br> 
+<br>
+<h1 class="aboutctrli">À propos de FLEUR</h1>
+<p class="about-text">
+Chez FLEUR, chaque fleur raconte une histoire.<br>
+
+Nous créons des compositions florales et des éléments de décoration inspirés par la nature, l’élégance et la simplicité.
+Notre univers est pensé pour sublimer vos espaces, vos moments et vos événements avec une touche délicate et raffinée. 
+Chaque création est réalisée avec soin, en sélectionnant des fleurs et des matériaux de qualité, afin d’offrir des arrangements uniques, harmonieux et durables.
+Chez FLEUR, nous croyons que la beauté se trouve dans les détails, et que chaque composition doit transmettre une émotion.
+</p>
+<img src="about.png" class="about-image">
+<br>
+<br>
+
+<h1 class="aboutctrl">Notre équipe</h1>
+<p class="echipa">
+FLEUR a été fondée en juillet 2025 par Fortuna Victoria, étudiante à l’UTM, et Gherega Ilinca, étudiante à l’ASEM.
+Nées d’une passion commune pour l’art floral, l’esthétique et la création, elles ont imaginé FLEUR comme un projet qui réunit élégance, créativité et respect de la nature.
+Fortuna et Ilinca forment une équipe complémentaire, alliant sens artistique, sens de l’organisation et attention aux détails, afin de proposer des compositions florales modernes, délicates et adaptées à chaque occasion.
+Aujourd’hui, l’équipe FLEUR développe des créations pour des événements, des espaces privés et professionnels, ainsi que des arrangements personnalisés, pensés pour transmettre une émotion et valoriser chaque moment.
+Et surtout, FLEUR continue de grandir,  portée par l’envie d’innover, de se perfectionner et d’offrir des créations uniques à chaque client.
+</p>
+
+<image src="echipa-image.png" class="echipa1-image">    </image>
+
+<h1 class="about">Pourquoi faire partie de notre équipe ?</h1>
+<section class="equipe-partie">
+  <p class="echipa2">
+   Chez FLEUR, nous croyons que chaque talent mérite de s’exprimer.
+Rejoindre notre équipe, c’est intégrer un environnement créatif et inspirant, où les idées sont valorisées
+ et où chaque membre contribue activement à la création de compositions florales uniques.
+Nous offrons l’opportunité de développer vos compétences, de participer à des projets variés et de grandir
+ dans un univers dédié à l’esthétique, à la qualité et à la passion pour l’art floral.
+Faire partie de FLEUR, c’est évoluer au sein d’une équipe jeune, dynamique et engagée, qui partage la même vision :
+ créer de la beauté et transmettre des émotions à travers chaque création.
+  </p>
+</section>
+
+<h1>Appliquer pour un job</h1>
+<form id="commandeForm"> 
+   <p id="msgCommande" style="display:none; text-align:center; margin-top:15px;">
+   Notre équipe vous contactera pour la prochaine étape. 
+    </p>
+
+  <label for="fname">Nom:</label>
+  <input type="text" id="fname" name="fname"><br><br>
+
+  <label for="lname">Prenom:</label>
+  <input type="text" id="lname" name="lname"><br><br>
+
+  <label for="numero">Numero:</label>
+  <input type="text" id="numero" name="numero"><br><br>
+  <label for="evenement">Postes vacants:</label>
+  <select id="evenement" name="evenement">
+    <option value="">Poste souhaité</option>
+    <option value="mariage">Fleuriste</option>
+    <option value="bapteme">Décorateur / Décoratrice événementiel(le)</option>
+    <option value="anniversaire">Photographe / créateur de contenu</option>
+    <option value="corporate">Stagiaire</option>
+    <option value="ceremonie">Community manager (réseaux sociaux)</option>
+  </select><br><br>
+  <label for="adresse">Description du candidat</label>
+  <input type="text" id="adresse" name="adresse"><br><br>
+
+  <input type="submit" value="Appliquer">
+</form>
+
+<p>
+Nous vous contacterons dans les plus brefs délais pour la prochaine étape du processus de sélection.
+</p>
+
+
+
+<footer  class="footer">
+  <div class="footer__inner">
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <ul>
+        <li>Email: victoria.fortuna@isa.utm.md</li>
+        <li>Telefon:060095109</li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Informations</h4>
+      <ul>
+        <li><a href="#">Terms et conditions</a></li>
+        <li><a href="#">Politique de confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    © 2026 UTM FCIM FI
+  </div>
+</footer>
+<script>
+   document.getElementById('commandeForm').addEventListener('submit', function(event) {
+    event.preventDefault(); // Empêche le formulaire de se soumettre normalement
+    // Affiche le message de confirmation
+    document.getElementById('msgCommande').style.display = 'block';
+    // Réinitialise le formulaire
+    this.reset();
+  });
+</script>
+
+</body>
+</html>

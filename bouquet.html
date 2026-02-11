@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FLEUR</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="smoke"></div>
+
+<header>
+  <nav>
+    <ul>
+      <li><a href="home.html">Accueil</a></li>
+
+      <li><a href="Products">Produits</a>
+        <ul>
+          <li><a href="bouquet.html">bouquet</a></li>
+          <li><a href="plantes.html">plantes d’intérieur</a></li>
+        </ul>
+      </li>
+      <li><a href="decor.html">Decor</a></li>
+      <li><a href="about.html">À propos</a></li>
+    </ul>
+  </nav>
+</header>
+
+<h1 id="bouquet" class="titlu">Créations florales</h1>
+<p class="subtitlu">Chaque création florale est une émotion en fleurs</p>
+
+<div class="gallery">
+  <span style="--i:0"><img src="c1.jpg"></span>
+  <span style="--i:1"><img src="c2.jpg"></span>
+  <span style="--i:2"><img src="c3.jpg"></span>
+  <span style="--i:3"><img src="c4.jpg"></span>
+  <span style="--i:4"><img src="c5.jpg"></span>
+  <span style="--i:5"><img src="c6.jpg"></span>
+</div>
+
+<section class="categories">
+  <h2>Catégories populaires</h2>
+
+  <div class="category-grid">
+
+    <a href="buchete.html" class="category-card">
+      <img src="buchet.jpg" alt="Bouquets">
+      <span>Bouquets</span>
+    </a>
+    <a href="cutii.html" class="category-card">
+      <img src="cutii.jpg" alt="Boîtes de fleurs">
+      <span>Boîtes de fleurs</span>
+    </a>
+    <a href="evenimente.html" class="category-card">
+      <img src="eveniment.jpg" alt="Événements">
+      <span>Événements</span>
+    </a>
+    <a href="cadouri.html" class="category-card">
+      <img src="cadou.jpg" alt="Cadeaux supplémentaires">
+      <span>Cadeaux supplémentaires</span>
+    </a>
+ </div>
+    <div class="beneficii-plante">
+
+  <h3>Pourquoi offrir un bouquet de fleurs ?</h3>
+
+  <ul class="lista-beneficii">
+    <li>
+      Transmettent des émotions sincères et permettent d’exprimer l’amour, la gratitude,
+      la joie ou le réconfort sans avoir besoin de mots.
+    </li>
+
+    <li>
+      Apportent immédiatement une touche d’élégance et de couleur à n’importe quel intérieur,
+      en créant une ambiance chaleureuse et accueillante.
+    </li>
+
+    <li>
+      Sont parfaits pour toutes les occasions spéciales, comme les anniversaires, les fêtes,
+      les remerciements ou les moments importants de la vie.
+    </li>
+
+    <li>
+      Sont composés avec soin par nos fleuristes afin d’offrir une création unique,
+      fraîche et harmonieuse à chaque commande.
+    </li>
+  </ul>
+
+
+  <div class="poze-beneficii">
+    <img src="buchet1.jpg" alt="Bouquet de fleurs">
+    <img src="buchet2.jpg" alt="Bouquet élégant">
+    <img src="buchet3.jpg" alt="Bouquet romantique">
+    <img src="buchet4.jpg" alt="Bouquet moderne">
+  </div>
+
+</div>
+
+</section>
+<h1 >Commander votre bouquet</h1>
+
+<form id="commandeForm">
+  <p id="msgCommande" style="display:none; text-align:center; margin-top:15px;">
+ Merci pour votre commande.
+Notre équipe vous contactera prochainement pour confirmer la disponibilité des fleurs et des plantes d’intérieur, ainsi que les détails de la livraison.
+</p>
+  <label for="fname">Nom:</label>
+  <input type="text" id="fname" name="fname"><br><br>
+
+  <label for="lname">Prenom:</label>
+  <input type="text" id="lname" name="lname"><br><br>
+
+  <label for="numero">Numero:</label>
+  <input type="text" id="numero" name="numero"><br><br>
+
+  <label for="adresse">Adresse:</label>
+  <input type="text" id="adresse" name="adresse"><br><br>
+
+  <input type="submit" value="Envoyer la commande">
+</form>
+
+<p> Dites-nous ce vous imaginez, nous créons un bouquet unique,
+    pensé spécialement pour votre moment...</p>
+
+    
+    <footer id="contact" class="footer">
+  <div class="footer__inner">
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <ul>
+        <li>Email:victoria.fortuna@isa.utm.md</li>
+        <li>Telefon: 0712 345 678</li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Informații</h4>
+      <ul>
+        <li><a href="#">Termeni și condiții</a></li>
+        <li><a href="#">Politica de confidențialitate</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    © 2026 UTM FCIM FI
+  </div>
+</footer>
+<script>
+  document.getElementById('commandeForm').addEventListener('submit', function(event) {
+    event.preventDefault(); // Empêche le formulaire de se soumettre normalement
+
+    // Affiche le message de confirmation
+    document.getElementById('msgCommande').style.display = 'block';
+
+    // Réinitialise le formulaire
+    this.reset();
+  });
+</script>
+
+</body>
+</html>
